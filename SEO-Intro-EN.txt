@@ -1,0 +1,51 @@
+IRON STRIKE — Tank Battle Arena
+====================================================
+
+ABOUT
+----------------------------------------------------
+IRON STRIKE is a fast-paced arcade tank battle game for your browser.
+Pilot your war machine deep into enemy lines, destroy 20 hostile tanks
+per stage, defend your command tower, and conquer 21 handcrafted
+battlefields. Grab supply badges to turn the tide of war!
+
+HOW TO PLAY
+----------------------------------------------------
+· Move with Arrow Keys / WASD, fire with SPACE
+· Destroy all 20 enemy tanks to clear a stage — scout runners,
+  medium brawlers and heavy armor will test your reflexes
+· Terrain tactics: brick walls crumble, steel plates block,
+  grass hides your advance
+· 6 battlefield power-ups: engine boost, freeze, shield,
+  cannon upgrade, extra armor, base fortify
+· If your command tower falls, the battle is lost — balance
+  attack and defense to win
+
+FEATURES
+----------------------------------------------------
+· 21 handcrafted battlefields with endless loop challenge
+· Smart enemy AI: patrol, hunt and suppress
+· Toy-soldier cartoon art style: metallic tanks, animated rivers,
+  atmospheric battle grounds
+· Fully original SFX and two BGM tracks (marching drums / battle groove)
+· Single player and local 2-player co-op
+· Keyboard + mobile virtual pad support
+· Battle reports, best-stage records and shareable score cards
+
+AUDIENCE
+----------------------------------------------------
+Perfect for fans of classic arcade, casual competitive and family
+fun. One round takes 3-5 minutes — jump in anytime, pause anytime.
+
+TECH INFO
+----------------------------------------------------
+· Engine: HTML5 Canvas (no plugins, runs in any browser)
+· Resolution: 512x448 classic ratio, auto-scaling
+· Languages: English / Chinese
+· Platforms: Desktop & mobile browsers
+· Play now: https://pipygames.com/games/iron-strike/
+
+SEO KEYWORDS
+----------------------------------------------------
+tank battle, IRON STRIKE, tank game, arcade shooter, 2 player tank,
+classic arcade, HTML5 game, free online game, browser tank game,
+retro tank arena, pipygames

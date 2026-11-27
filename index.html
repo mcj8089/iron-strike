@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<title>Iron Strike — Tank Battle Arena | pipygames.com</title>
+
+<!-- ======================= SEO / 社媒预览（OG + Twitter Card） ======================= -->
+<meta name="description" content="Iron Strike — a fast-paced arcade tank battle. Defend your command tower, crush enemy armor and clear 21 battlefields. Free to play on pipygames.com" />
+<meta name="keywords" content="tank battle, iron strike, arcade, h5 game, pipygames" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="pipygames.com" />
+<meta property="og:title" content="Iron Strike — Tank Battle Arena" />
+<meta property="og:description" content="Defend your command tower, crush enemy armor and clear 21 battlefields. Play free on pipygames.com" />
+<meta property="og:image" content="https://pipygames.com/games/iron-strike/assets/images/og-cover.png" />
+<meta property="og:url" content="https://pipygames.com/games/iron-strike/" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Iron Strike — Tank Battle Arena" />
+<meta name="twitter:description" content="Defend your command tower, crush enemy armor and clear 21 battlefields. Play free on pipygames.com" />
+<meta name="twitter:image" content="https://pipygames.com/games/iron-strike/assets/images/og-cover.png" />
+
+<!-- 线上 SDK（本地开发不可达时静默失败，由 src/sdk/ 本地源码接管） -->
+<script src="https://pipygames.com/sdk/pipysdk.min.js" async onerror="window.__PIPYSDK_REMOTE__='offline'"></script>
+
+<!-- importmap：预留第三方库别名（当前工程零依赖，全部本地 ES Module） -->
+<script type="importmap">
+{
+  "imports": {
+    "config/": "./config/",
+    "src/": "./src/"
+  }
+}
+</script>
+
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2320301e'/%3E%3Crect x='7' y='12' width='18' height='12' rx='3' fill='%235fb7e8'/%3E%3Crect x='14' y='4' width='4' height='10' fill='%232f7fb8'/%3E%3Crect x='4' y='22' width='5' height='6' rx='2' fill='%2323271f'/%3E%3Crect x='23' y='22' width='5' height='6' rx='2' fill='%2323271f'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <!-- 游戏舞台：六层画布叠加（底层底图 → 地形 → 实体 → 草丛 → 特效 → 幕布/HUD） -->
+  <div class="stage-outer">
+    <div class="stage-frame" id="stage-frame">
+      <canvas id="cv-bg"    class="layer"></canvas>
+      <canvas id="cv-map"   class="layer"></canvas>
+      <canvas id="cv-ent"   class="layer"></canvas>
+      <canvas id="cv-grass" class="layer"></canvas>
+      <canvas id="cv-fx"    class="layer"></canvas>
+      <canvas id="cv-stage" class="layer"></canvas>
+    </div>
+  </div>
+
+  <!-- DOM UI 层：开屏 / 菜单 / 引导 / 战报 / 分享 / 虚拟键（ui.js 动态构建） -->
+  <div id="ui-root"></div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
